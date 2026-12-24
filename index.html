@@ -44,7 +44,9 @@
 					<li><a href="#about">About</a></li>
 					<li><a href="#cv">CV</a></li>
 					<li><a href="#projects">Projects</a></li>
-					<li><a href="#blog">Blog</a></li>
+					<!-- Blog is hidden until there is a first post. To restore it, uncomment this
+						link, the blog article, and the blog.js script below. -->
+					<!-- <li><a href="#blog">Blog</a></li> -->
 					<li><a href="#contact">Contact</a></li>
 					<!-- <li><a href="#elements">Elements</a></li> -->
 					
@@ -119,18 +121,67 @@
 			<!-- Projects -->
 			<article id="projects">
 				<h2 class="major">Projects</h2>
-				<span class="image main"><img src="images/pic03.jpg" alt="" /></span>
-				<p><b>Under Construction! :)</b></p>
+				<h3 class="cv-section-title"><i class="fas fa-flask"></i> Research</h3>
+				<div class="cv-timeline">
+					<div class="cv-timeline-item">
+						<h4>CHEERSafe <span class="cv-tag">Lead developer</span></h4>
+						<p class="cv-meta">Python, parallel computing &bull; <a href="https://mhmdaskari.github.io/CHEERSafe/" target="_blank" rel="noopener noreferrer">Docs</a></p>
+						<p>A Python library that estimates hurricane wind and flood losses for 1.15 million single-family homes in 45 North Carolina counties, built for the NSF CoPe-CHEER project. Generating its damage library runs 65&times; faster on 112 cores.</p>
+					</div>
+					<div class="cv-timeline-item">
+						<h4>AI-driven building inventory <span class="cv-tag">Research</span></h4>
+						<p class="cv-meta">Vision transformers, gradient boosting</p>
+						<p>A pipeline that fuses FEMA, Microsoft, NSI, and parcel data to describe 5.65 million buildings in North Carolina. A vision transformer classifies roof shapes (F1 0.92), and gradient-boosting imputation cuts structure-value error by 37%.</p>
+					</div>
+					<div class="cv-timeline-item">
+						<h4>RAPID-A <span class="cv-tag">Co-first author</span></h4>
+						<p class="cv-meta">Deep ensembles, satellite imagery &bull; <a href="https://doi.org/10.1061/AOMJAH.AOENG-0043" target="_blank" rel="noopener noreferrer">Paper</a></p>
+						<p>An uncertainty-aware ensemble of segmentation models that maps building damage after earthquakes. It was developed on satellite images of the 2023 T&uuml;rkiye earthquakes and generalizes to unseen cities.</p>
+					</div>
+					<div class="cv-timeline-item">
+						<h4>Hurricane insurance claims <span class="cv-tag">Second author</span></h4>
+						<p class="cv-meta">XGBoost &bull; <a href="https://doi.org/10.1007/s11069-026-08059-z" target="_blank" rel="noopener noreferrer">Paper</a></p>
+						<p>A model that predicts which buildings file wind claims, built on 736,000 building&ndash;hurricane observations. On held-out data it cut total claim-count error to 5.6%, from 42.1% with logistic regression.</p>
+					</div>
+					<div class="cv-timeline-item">
+						<h4>Ground-motion selection <span class="cv-tag">Research</span></h4>
+						<p class="cv-meta">JAX, GPU computing &bull; <a href="https://github.com/NHR3-UCLA/gmsm_multiple_target_spectra" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+						<p>A GPU-resident greedy search that selects 200 earthquake records in 0.06 seconds, down from 122 seconds with the earlier OpenCL tool, with an equal or better fit to the mean spectrum.</p>
+					</div>
+				</div>
+				<hr />
+				<h3 class="cv-section-title"><i class="fas fa-code"></i> AI and open source</h3>
+				<div class="cv-timeline">
+					<div class="cv-timeline-item">
+						<h4>Overleaf Web MCP <span class="cv-tag">Open source</span></h4>
+						<p class="cv-meta">TypeScript, Node.js &bull; <a href="https://github.com/mhmdaskari/overleaf-web-mcp" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+						<p>A Model Context Protocol server with 31 tools that lets AI assistants read, edit, compile, and review Overleaf projects. Revision-checked writes, tracked changes, and plan-then-confirm sync keep agent edits safe.</p>
+					</div>
+					<div class="cv-timeline-item">
+						<h4>Reducing LLM overconfidence <span class="cv-tag">Course project</span></h4>
+						<p class="cv-meta">Python, LLM evaluation &bull; <a href="https://github.com/mhmdaskari/llm-confidence-scoring" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+						<p>A study showing that stating the logarithmic scoring rule in the prompt curbs a model&rsquo;s overconfidence on MMLU and MMLU-Pro at negligible cost to accuracy.</p>
+					</div>
+					<div class="cv-timeline-item">
+						<h4>Causal Reasoning Agent <span class="cv-tag">Course project, team of 4</span></h4>
+						<p class="cv-meta">Python &bull; <a href="https://github.com/k-oconnor/causal_reasoning_agent" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+						<p>An LLM-agnostic agent framework with Kripke epistemic reasoning. I built its Mastermind and 2048 environments, evaluation runners, and a decision-trace dashboard.</p>
+					</div>
+					<div class="cv-timeline-item">
+						<h4>EEG classification <span class="cv-tag">Course project</span></h4>
+						<p class="cv-meta">TensorFlow &bull; <a href="https://github.com/mhmdaskari/EEG_DL_Classification" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+						<p>A comparison of CRNN, LSTM, conditional GAN, and CNN models on EEG time-series data.</p>
+					</div>
+				</div>
 			</article>
 
 			<!-- Blog -->
+			<!--
 			<article id="blog">
 				<h2 class="major">Blog</h2>
-				<!-- <span class="image main"><img src="images/pic03.jpg" alt="Blog" /></span> -->
-				<div id="blog-posts">
-					<!-- Blog posts will be inserted here -->
-				</div>
+				<div id="blog-posts"></div>
 			</article>
+			-->
 
 			<!-- Contact -->
 			<article id="contact">
@@ -446,7 +497,7 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 	<script src="assets/js/breakpoints.min.js"></script>
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
-	<script src="assets/js/blog.js"></script>
+	<!-- <script src="assets/js/blog.js"></script> -->
 	<script>
 		document.addEventListener("DOMContentLoaded", function() {
 			fetch("cv/cv.html")
